@@ -1,0 +1,68 @@
+<!--
+Session 2 Mini-Project: Adding a Real Layout with Flexbox
+-------------------------------------------------------------
+This builds on Session 1's About Me page. Your tasks:
+
+1. The <header> now has a <nav> with a list of links added - use Flexbox
+   on the header so the name and nav sit side by side, with the nav
+   pushed to the right and everything vertically centered
+
+2. The "interests" list should switch from a stacked <ul> to a Flexbox
+   row, with even spacing between each item
+
+3. In style.css, change at least one padding or margin value from px to
+   rem
+
+4. Add a media query: when the screen is 600px or narrower, the header's
+   Flexbox row should switch to a column (name on top, nav links below)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Mustafi - Frontend Developer</title>
+    <link rel="stylesheet" href="starter_flexbox_style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mustafi</h1>
+        <nav>
+            <ul>
+                <li><a href="#bio">Bio</a></li>
+                <li><a href="#interests">Interests</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="bio">
+            <h2>About Me</h2>
+            <p>
+                I'm a frontend developer based in Lagos, Nigeria, working
+                mainly with <span class="highlight">React, Next.js, and
+                TypeScript</span>. I also teach programming, helping
+                students go from complete beginners to confident builders
+                of their own projects.
+            </p>
+        </section>
+
+        <section id="interests">
+            <h2>My Interests</h2>
+            <!-- TODO: turn this list into a Flexbox row instead of a stacked list -->
+            <ul class="interests-list">
+                <li>Building and teaching web development</li>
+                <li>Creative writing and ghostwriting fiction</li>
+                <li>Graphic design in Figma</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <p>Get in touch: <a href="mailto:hello@example.com">hello@example.com</a></p>
+    </footer>
+
+</body>
+</html>

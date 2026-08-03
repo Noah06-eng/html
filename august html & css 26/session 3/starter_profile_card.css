@@ -1,0 +1,79 @@
+/*
+Session 3 Project: Profile Card Styling
+-------------------------------------------------------------
+Complete each TODO below, in order.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    /* TODO: min-height: 100vh, display: flex, justify-content: center,
+       align-items: center - to center the card on the whole page */
+}
+
+.card {
+    background-color: white;
+    padding: 2rem;
+    width: 320px;
+    text-align: center;
+    /* TODO: border-radius and box-shadow to make this look like a
+       real, elevated card */
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    /* TODO: border-radius to make this a circle, and object-fit so it
+       doesn't stretch */
+    margin-bottom: 1rem;
+}
+
+h1 {
+    margin: 0.5rem 0 0 0;
+    font-size: 1.5rem;
+}
+
+.title {
+    color: #666;
+    margin: 0.25rem 0 1rem 0;
+}
+
+.bio {
+    font-size: 0.95rem;
+    color: #444;
+    margin-bottom: 1.5rem;
+}
+
+.social-links {
+    /* TODO: display: flex, justify-content: center, gap - to arrange
+       links in a neat row */
+    list-style: none;
+    padding: 0;
+    margin-bottom: 1.5rem;
+}
+
+.social-links a {
+    color: #0056b3;
+    text-decoration: none;
+}
+
+.cta-button {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    /* TODO: add a transition here, on THIS rule (not the :hover rule) */
+}
+
+/* TODO: add a .cta-button:hover rule that changes background-color */
+
+/* TODO: add a media query for screens 400px or narrower - reduce the
+   card's padding and width so it fits comfortably on a small phone */

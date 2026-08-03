@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noah | Profile</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f3f4f6;
+            color:#333;
+        }
+
+        /* Header */
+
+        .header{
+            background:linear-gradient(135deg,#111,#444);
+            color:white;
+            text-align:center;
+            padding:60px 20px;
+        }
+
+        .profile-pic{
+            width:170px;
+            height:170px;
+            border-radius:50%;
+            object-fit:cover;
+            border:6px solid white;
+            margin-bottom:20px;
+        }
+
+        .header h1{
+            font-size:45px;
+        }
+
+        .header p{
+            margin-top:10px;
+            font-size:20px;
+            color:#ddd;
+        }
+
+        .buttons{
+            margin-top:25px;
+        }
+
+        .buttons button{
+            padding:12px 28px;
+            margin:8px;
+            border:none;
+            border-radius:30px;
+            cursor:pointer;
+            font-size:16px;
+            transition:.3s;
+        }
+
+        .contact{
+            background:#0077ff;
+            color:white;
+        }
+
+        .portfolio{
+            background:white;
+            color:#111;
+        }
+
+        .buttons button:hover{
+            transform:scale(1.05);
+        }
+
+        /* Cards */
+
+        .container{
+            width:90%;
+            max-width:1000px;
+            margin:40px auto;
+        }
+
+        .card{
+            background:white;
+            border-radius:15px;
+            padding:30px;
+            margin-bottom:25px;
+            box-shadow:0 5px 15px rgba(0,0,0,.15);
+        }
+
+        .card h2{
+            margin-bottom:15px;
+            color:#111;
+        }
+
+        .card p{
+            line-height:1.8;
+            color:#555;
+        }
+
+        /* Interests */
+
+        .interests{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            margin-top:20px;
+        }
+
+        .interest-box{
+            background:#0077ff;
+            color:white;
+            padding:25px;
+            border-radius:15px;
+            text-align:center;
+            transition:.3s;
+        }
+
+        .interest-box:hover{
+            transform:translateY(-8px);
+        }
+
+        /* Skills */
+
+        .skills{
+            display:flex;
+            flex-wrap:wrap;
+            gap:15px;
+            margin-top:20px;
+        }
+
+        .skill{
+            background:#111;
+            color:white;
+            padding:10px 20px;
+            border-radius:30px;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:30px;
+            margin-top:40px;
+        }
+
+        footer a{
+            color:#4da3ff;
+            text-decoration:none;
+        }
+        .header h1{
+            margin-right: 100%;
+        }
+        .header button{
+            margin-left: 90%;
+            text-align:center;
+           border-radius: 60px;
+           background-color: #0077ff;
+           color: white;
+           padding: 10px 20px;
+           margin-bottom: 30px;
+         display: grid;
+         grid-auto-flow: column;
+         gap: 15px;              
+           
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+      
+
+        <h1>Noah</h1>
+        <p>
+            <button class="contact">Bio</button>
+            <button class="portfolio">Interests</button>
+            <button class="portfolio">Contact</button>
+        </p>
+
+        <p>Frontend Developer • React Developer • Programming Tutor</p>
+
+       
+
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>👋 About Me</h2>
+
+            <p>
+                I'm a frontend developer based in Lagos, Nigeria.
+                I specialize in building responsive and modern web
+                applications using HTML, CSS, JavaScript, React,
+                Next.js, and TypeScript.
+
+                I also enjoy teaching programming and helping beginners
+                become confident developers by building real-world
+                projects.
+            </p>
+        </div>
+
+       
+
+        <div class="card">
+
+            <h2>⭐ My Interests</h2>
+
+            <div class="interests">
+
+                <div class="interest-box">
+                    🌐
+                    <h3>Web Development</h3>
+                    <p>Building modern responsive websites.</p>
+                </div>
+
+                <div class="interest-box">
+                    📚
+                    <h3>Teaching</h3>
+                    <p>Helping beginners become developers.</p>
+                </div>
+
+                <div class="interest-box">
+                    ✍
+                    <h3>Creative Writing</h3>
+                    <p>Writing stories and fiction.</p>
+                </div>
+
+                <div class="interest-box">
+                    🎨
+                    <h3>Graphic Design</h3>
+                    <p>Designing beautiful interfaces in Figma.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <h2>📩 Get In Touch</h2>
+
+        <br>
+
+        <p>Email:
+            <a href="mailto:hello@gmail.com">hello@gmail.com</a>
+        </p>
+
+    </footer>
+
+</body>
+</html>

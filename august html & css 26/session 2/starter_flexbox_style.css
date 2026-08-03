@@ -1,0 +1,83 @@
+/*
+Session 2 Mini-Project: Flexbox Layout Styling
+-------------------------------------------------------------
+Your tasks:
+
+1. Make the <header> a Flexbox row: name on the left, nav on the right,
+   vertically centered (hint: justify-content: space-between, align-items: center)
+
+2. Style the nav's <ul> so it's ALSO a Flexbox row (so the links sit
+   side by side instead of stacked), with some spacing between each link
+
+3. Make .interests-list a Flexbox row too, with even spacing between items
+   (hint: justify-content: space-around or space-between)
+
+4. Change at least one padding/margin value below from px to rem
+
+5. Add a media query at the bottom: when the screen is 600px or narrower,
+   make the header's flex-direction switch to column
+*/
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #fdfdfd;
+    color: #222;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.highlight {
+    background-color: #fff3a3;
+    padding: 0 4px;
+}
+
+#bio {
+    padding: 20px;
+    border: 2px solid #ddd;
+    margin: 20px;
+    max-width: 600px;
+}
+
+header {
+    /* TODO: display: flex, justify-content, align-items */
+    background-color: #222;
+    color: #fff;
+    padding: 20px;
+}
+
+header nav ul {
+    /* TODO: display: flex, and some gap or spacing between links */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.interests-list {
+    /* TODO: display: flex, justify-content */
+    list-style: none;
+    padding: 0;
+}
+
+footer {
+    background-color: #222;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+footer a {
+    color: #9fd3ff;
+}
+
+main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* TODO: add your media query here */

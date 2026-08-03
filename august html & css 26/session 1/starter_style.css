@@ -1,0 +1,35 @@
+/*
+Session 1 Mini-Project: About Me Page Styling
+-------------------------------------------------------------
+Your tasks:
+
+1. Style the body: pick a font-family and a background-color
+
+2. Add a class called "highlight" (use it on at least one word or phrase
+   in your bio by adding class="highlight" to a <span> around it) and
+   give it a background-color
+
+3. Style the #bio section using the box model:
+   - Add padding (space inside the box, between content and border)
+   - Add a border
+   - Add a margin (space outside the box, between it and other elements)
+
+4. Style your header and footer with a different background-color than
+   the body, so they stand out visually
+*/
+
+body {
+    /* TODO: font-family and background-color */
+}
+
+.highlight {
+    /* TODO: background-color (try a bright, noticeable color) */
+}
+
+#bio {
+    /* TODO: padding, border, margin */
+}
+
+header, footer {
+    /* TODO: background-color, maybe some padding too */
+}
