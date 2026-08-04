@@ -1,0 +1,94 @@
+/*
+Session 8 Project: Responsive Navbar Landing Page Styling
+-------------------------------------------------------------
+This file is written MOBILE-FIRST: base styles below are for a narrow
+screen. Complete each TODO, in order.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    color: #222;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    /* TODO: position: sticky, top: 0, z-index */
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+/* Hide the actual checkbox input completely - we only interact with
+   the visible label */
+.menu-toggle-checkbox {
+    display: none;
+}
+
+.hamburger-icon {
+    font-size: 1.75rem;
+    cursor: pointer;
+}
+
+.nav-links {
+    /* TODO: display: none by default (mobile-first: hidden until toggled) */
+    flex-direction: column;
+    list-style: none;
+    padding: 1rem;
+    margin: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* TODO: add the key rule here -
+   .menu-toggle-checkbox:checked ~ .nav-links { display: flex; } */
+
+.nav-links a {
+    display: block;
+    padding: 0.5rem 0;
+    color: #222;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background-color: #f5f6f8;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.cta-button {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+/* TODO: add a min-width: 768px media query that:
+   - shows .nav-links as a flex ROW automatically, resets its position
+     back to normal (position: static) since it no longer needs to
+     drop down as an overlay
+   - hides .hamburger-icon entirely */

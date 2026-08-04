@@ -1,0 +1,77 @@
+/*
+Session 6 Project: Blog Article Styling
+-------------------------------------------------------------
+Complete each TODO below, in order.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #222;
+    /* TODO: line-height for comfortable long-form reading (try 1.7) */
+    margin: 0;
+    padding: 2rem 1.5rem;
+}
+
+article {
+    /* TODO: max-width using the ch unit (try 65ch), margin: 0 auto to center it */
+}
+
+.article-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.article-header h1 {
+    /* TODO: font-size (make it clearly the biggest text on the page) */
+    margin-bottom: 0.5rem;
+}
+
+.meta {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+figure {
+    margin: 2rem 0;
+}
+
+figure img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 0.85rem;
+    color: #777;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+h2 {
+    /* TODO: font-size (bigger than body text, smaller than h1) */
+    margin-top: 2.5rem;
+}
+
+/* TODO: add a .article-intro::first-letter rule for a drop cap
+   (font-size, font-weight, float: left, line-height, margin-right) */
+
+blockquote {
+    border-left: 4px solid #222;
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #444;
+    /* TODO: position: relative (needed for the ::before quote mark below) */
+}
+
+/* TODO: add a blockquote::before rule -
+   content: "\201C", font-size, color, position: absolute, left, top */

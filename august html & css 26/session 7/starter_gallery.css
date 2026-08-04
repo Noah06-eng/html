@@ -1,0 +1,56 @@
+/*
+Session 7 Project: Photo Gallery Styling
+-------------------------------------------------------------
+Complete each TODO below, in order.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f5f6f8;
+    margin: 0;
+    padding: 2rem;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.gallery {
+    /* TODO: display: grid */
+    /* TODO: grid-template-columns using repeat(auto-fit, minmax(220px, 1fr)) */
+    gap: 1rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    /* TODO: position: relative (anchor for the overlay) */
+    /* TODO: overflow: hidden (clips the overlay to this box's rounded corners) */
+    border-radius: 8px;
+}
+
+.gallery-item img {
+    width: 100%;
+    /* TODO: aspect-ratio: 1 / 1 for a consistent square shape */
+    /* TODO: object-fit: cover so images don't stretch */
+    display: block;
+}
+
+.overlay {
+    /* TODO: position: absolute, inset: 0 */
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.1rem;
+    /* TODO: opacity: 0 by default */
+    /* TODO: transition for opacity */
+}
+
+/* TODO: add a .gallery-item:hover .overlay rule that sets opacity to 1 */

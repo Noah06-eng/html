@@ -1,0 +1,60 @@
+<!--
+Session 11 Project: Contact Page (contact.html)
+-------------------------------------------------------------
+Your tasks:
+
+1. Copy the same nav block again (mark Contact as active this time)
+2. Complete the form below - it already has the name and email fields
+   done for you as an example; add the message field yourself
+3. Copy the same footer
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Evergreen Consulting</title>
+    <link rel="stylesheet" href="starter_site.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Evergreen Consulting</div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+        <label for="menu-toggle" class="hamburger-icon">&#9776;</label>
+
+        <ul class="nav-links">
+            <li><a href="starter_index.html">Home</a></li>
+            <li><a href="starter_about.html">About</a></li>
+            <li><a href="starter_contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Get In Touch</h1>
+
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <!-- TODO: add a form-group for a "message" field, using a
+                 <textarea> instead of <input>, with rows="5" -->
+
+            <button type="submit">Send Message</button>
+        </form>
+    </main>
+
+    <footer>
+        <p><!-- TODO: same footer content as the other pages --></p>
+    </footer>
+
+</body>
+</html>

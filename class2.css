@@ -1,0 +1,81 @@
+*{
+   margin: 0;
+   padding: 0;
+    
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+.card {
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    padding: 50px;
+   
+}
+img {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+   text-align: center;
+   margin-left: 50px;
+}
+.card h1{
+    
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.title{
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+}
+.bio {
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-style: italic;
+}
+.cta-button {
+    display: block;
+    width: 50%;
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    justify-content: center;
+    margin: 0 auto;
+    transition: background-color 1s ease;
+}
+
+.cta-button:hover {
+    background-color: #0057b354;
+}
+.social-links {
+  list-style: none;
+    padding: 0;
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+@media (max-width: 400px) {
+    .card {
+        width: 90%;
+        padding: 20px;
+    }
+}

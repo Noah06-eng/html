@@ -1,9 +1,3 @@
-/*
-Session 3 Project: Profile Card Styling
--------------------------------------------------------------
-Complete each TODO below, in order.
-*/
-
 * {
     box-sizing: border-box;
 }
@@ -55,6 +49,9 @@ h1 {
     list-style: none;
     padding: 0;
     margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
 }
 
 .social-links a {

@@ -1,0 +1,179 @@
+/*
+Session 12 Project: Shared Site Styling (Part 2)
+-------------------------------------------------------------
+This extends Session 11's site.css with form validation styling and a
+services grid. Everything from Session 11 is included below already -
+your job is to complete the new TODOs.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --main-color: #222;
+    --accent-color: #2a6f5b;
+    --spacing-unit: 1rem;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    color: var(--main-color);
+    line-height: 1.6;
+}
+
+/* --- Shared navbar --- */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--accent-color);
+}
+
+.menu-toggle-checkbox {
+    display: none;
+}
+
+.hamburger-icon {
+    font-size: 1.75rem;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    list-style: none;
+    padding: 1rem;
+    margin: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.menu-toggle-checkbox:checked ~ .nav-links {
+    display: flex;
+}
+
+.nav-links a {
+    display: block;
+    padding: 0.5rem 0;
+    color: var(--main-color);
+    text-decoration: none;
+}
+
+.nav-links a.active {
+    color: var(--accent-color);
+    font-weight: 700;
+}
+
+@media (min-width: 768px) {
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        gap: 1.5rem;
+        position: static;
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .hamburger-icon {
+        display: none;
+    }
+}
+
+/* --- Shared page content wrapper --- */
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+/* --- Shared footer --- */
+
+footer {
+    background-color: var(--main-color);
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+}
+
+/* --- Contact form styling --- */
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+button[type="submit"] {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* --- NEW: form validation styling --- */
+
+/* TODO: add an input:focus, textarea:focus rule -
+   outline: none, border-color: var(--accent-color),
+   box-shadow (a soft colored glow) */
+
+/* TODO: add an input:invalid:not(:placeholder-shown),
+   textarea:invalid:not(:placeholder-shown) rule -
+   border-color: a red/warning color
+   (remember :not(:placeholder-shown) so untouched fields
+   don't show red immediately on page load) */
+
+/* TODO: add an input::placeholder, textarea::placeholder rule -
+   color: a muted gray, maybe font-style: italic */
+
+/* --- NEW: services grid --- */
+
+.services-grid {
+    /* TODO: display: grid, grid-template-columns using
+       repeat(auto-fit, minmax(220px, 1fr)), gap */
+}
+
+.service-card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    /* TODO: transition for transform */
+}
+
+/* TODO: add a .service-card:hover rule - transform: translateY(-5px) */

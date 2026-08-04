@@ -1,0 +1,107 @@
+/*
+Session 5 Project: Pricing Cards Styling
+-------------------------------------------------------------
+Complete each TODO below, in order.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f5f6f8;
+    margin: 0;
+    color: #222;
+}
+
+.pricing-section {
+    text-align: center;
+    padding: 3rem 1.5rem;
+}
+
+.pricing-container {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 2rem auto 0 auto;
+    /* TODO: flex-wrap so cards move to a new line on narrow screens */
+}
+
+.pricing-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    /* TODO: flex: 1 and min-width, so cards share space equally */
+    /* TODO: transition for transform and box-shadow (for the hover lift) */
+}
+
+/* TODO: add a .pricing-card:hover rule - translateY(-8px) and a
+   stronger box-shadow */
+
+.price {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 1rem 0;
+}
+
+.price span {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #666;
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.features li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cta-button {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+.cta-button:hover {
+    background-color: #444;
+}
+
+/* --- The featured (middle) card --- */
+
+.pricing-card.featured {
+    /* TODO: position: relative (needed so the badge below positions
+       itself relative to THIS card) */
+    /* TODO: transform: scale(1.05) to make it slightly bigger */
+    /* TODO: a stronger box-shadow than the regular cards */
+}
+
+.pricing-card.featured::before {
+    /* TODO: content: "Most Popular" - REQUIRED or nothing will show up */
+    /* TODO: position: absolute, top, right (to place it in the top-right corner) */
+    background-color: #222;
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+/* TODO: add a media query for screens 700px or narrower - switch
+   .pricing-container to flex-direction: column, and remove the
+   featured card's scale (set it back to scale(1)) so it doesn't
+   look oversized when stacked */

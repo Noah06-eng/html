@@ -1,0 +1,61 @@
+<!--
+Session 12 Project: Services Page (services.html)
+-------------------------------------------------------------
+Your tasks:
+
+1. Copy the same nav block from your other pages here (mark Services
+   as active) - and don't forget to ADD a Services link to the nav on
+   your OTHER pages too (index.html, about.html, contact.html), since
+   every page's nav needs to stay consistent
+2. Add at least 3 .service-card entries inside .services-grid, following
+   the pattern of the first one below
+3. Copy the same footer from your other pages
+
+Also, on your Contact page's form (from Session 11), add a placeholder
+attribute to each field, e.g.:
+    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Services - Evergreen Consulting</title>
+    <link rel="stylesheet" href="starter_site_v2.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Evergreen Consulting</div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+        <label for="menu-toggle" class="hamburger-icon">&#9776;</label>
+
+        <ul class="nav-links">
+            <li><a href="starter_index.html">Home</a></li>
+            <li><a href="starter_about.html">About</a></li>
+            <li><a href="starter_services.html" class="active">Services</a></li>
+            <li><a href="starter_contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Our Services</h1>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Sustainability Audits</h3>
+                <p>A full review of your current operations, with a clear, prioritized action plan.</p>
+            </div>
+
+            <!-- TODO: add at least 2 more .service-card entries -->
+
+        </div>
+    </main>
+
+    <footer>
+        <p><!-- TODO: same footer content as your other pages --></p>
+    </footer>
+
+</body>
+</html>

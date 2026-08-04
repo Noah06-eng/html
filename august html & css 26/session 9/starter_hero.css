@@ -1,0 +1,62 @@
+/*
+Session 9 Project: Animated Hero Styling (Part 1)
+-------------------------------------------------------------
+Complete each TODO below, in order.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    /* TODO: define at least 3 variables here, e.g.
+       --main-color, --accent-color, --spacing-unit */
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    /* TODO: use var(--main-color) for the text color */
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #f5f6f8;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.cta-button {
+    /* TODO: use var(--accent-color) for background-color */
+    color: white;
+    border: none;
+    /* TODO: use var(--spacing-unit) for padding */
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* TODO: define an @keyframes rule here, e.g. "fadeInUp", going
+   from opacity 0 + translateY(20px) to opacity 1 + translateY(0) */
+
+.hero-content {
+    /* TODO: apply the animation here, e.g.
+       animation: fadeInUp 0.8s ease-out; */
+}
+
+/* TODO (stretch): define a second, slightly different @keyframes
+   animation and apply it to .cta-button with a small animation-delay,
+   so the button appears just after the text above it */

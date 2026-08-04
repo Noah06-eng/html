@@ -1,0 +1,47 @@
+<!--
+Session 8 Project: Responsive Navbar Landing Page
+-------------------------------------------------------------
+Your tasks:
+
+1. Fill in your logo/site name and 3-4 nav links
+2. Fill in the hero section with a headline, subtext, and a button
+3. In style.css, complete all the TODOs to:
+   - Make the navbar sticky
+   - Hide the nav links by default (mobile-first) and show them when
+     the hamburger checkbox is checked
+   - Show the nav links automatically (and hide the hamburger icon) once
+     the screen is wide enough
+
+IMPORTANT: notice the checkbox, label, and nav links are SIBLINGS below
+(none of them nested inside each other) - this matters for the CSS
+selector to work.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="starter_landing.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><!-- TODO: your site name --></div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+        <label for="menu-toggle" class="hamburger-icon">&#9776;</label>
+
+        <ul class="nav-links">
+            <!-- TODO: add 3-4 <li><a href="#">Link</a></li> entries -->
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1><!-- TODO: headline --></h1>
+        <p><!-- TODO: subtext --></p>
+        <button class="cta-button">Get Started</button>
+    </section>
+
+</body>
+</html>

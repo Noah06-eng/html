@@ -1,0 +1,7 @@
+loaded_h_0(function(_){var window=this;
+_.v("GFartf");
+var g_v=_.y("GFartf");var h_v=class extends _.Is{constructor(a){super(a.Na);this.oa=this.getRoot().hasClass("isActive");this.Aa=this.Ja("vyyg5");this.Ca=_.Ps(this).Pr().Gc(function(){var b=this.getRoot();this.oa?b.addClass("isActive"):b.addClass("sf4e6b");this.oa&&this.Aa.Zb(_.qm(b.getData("loadingmessage"),""));this.oa||setTimeout(this.Ba.bind(this),500)}).build();this.Ea=_.Ps(this).Gc(()=>{var b=this.getRoot();b.hasClass("sf4e6b")&&(b.removeClass("sf4e6b"),this.oa||b.removeClass("isActive"),this.Aa.Zb(""),this.trigger("ZYIfFd"))}).build()}isActive(){return this.oa}setActive(a){this.oa=
+a;this.Ca()}Da(a){var b=a.data.Jlb;switch(a.data.name){case "data-active":this.setActive(b=="true")}}Ba(){this.Ea()}};h_v.prototype.$wa$kWijWc=function(){return this.Ba};h_v.prototype.$wa$dyRcpb=function(){return this.Da};h_v.prototype.$wa$qs41qe=function(){return this.isActive};_.Ks(g_v,h_v);
+_.x();
+});
+// Google Inc.
